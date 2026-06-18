@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>吴纪樊 - 个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft Yahei", sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.7;
+            padding: 20px 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px 50px;
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* 头部信息 */
+        .header {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #e8edf2;
+            margin-bottom: 35px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .header .sub-title {
+            font-size: 18px;
+            color: #607d8b;
+            margin-bottom: 12px;
+        }
+
+        .header .base-info {
+            font-size: 15px;
+            color: #718096;
+        }
+
+        /* 通用板块样式 */
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            color: #34495e;
+            font-weight: 600;
+            padding-left: 10px;
+            border-left: 4px solid #81c784;
+            margin-bottom: 18px;
+        }
+
+        .content {
+            font-size: 15px;
+            color: #4a4a4a;
+        }
+
+        /* 条目布局 */
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item-top {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 6px;
+        }
+
+        .item-name {
+            font-weight: 500;
+            font-size: 16px;
+            color: #2d3748;
+        }
+
+        .item-time {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .item-desc {
+            padding-left: 4px;
+            color: #575757;
+        }
+
+        /* 技能标签 */
+        .tag-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .tag {
+            background-color: #f0f7f0;
+            color: #43a047;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        /* 联系板块 */
+        .contact {
+            padding-top: 20px;
+            border-top: 1px solid #e8edf2;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 8px 0;
+            color: #666;
+        }
+
+        /* 响应式 手机适配 */
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 20px;
+                margin: 0 10px;
+            }
+            .header h1 {
+                font-size: 28px;
+            }
+            .item-top {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部个人信息 -->
+        <div class="header">
+            <h1>吴纪樊</h1>
+            <div class="sub-title">扬州大学 | 会计学 本科在读</div>
+            <div class="base-info">
+                意向岗位：会计 | 年龄：20 | 政治面貌：共青团员 | 民族：汉族<br>
+                毕业时间：2028.07
+            </div>
+        </div>
+
+        <!-- 自我评价 -->
+        <div class="section">
+            <h2 class="section-title">自我评价</h2>
+            <div class="content">
+                <p>具备扎实的会计学专业知识，系统学习基础会计、高级财务会计、审计、财务管理等多门核心课程，能够熟练运用专业知识处理各类财务问题。为人诚实勤恳、踏实肯干，拥有优秀的团队协作能力与执行力，责任心强，可承受工作压力，注重工作效率与细节，时间观念良好。</p>
+            </div>
+        </div>
+
+        <!-- 教育经历 -->
+        <div class="section">
+            <h2 class="section-title">教育背景</h2>
+            <div class="content">
+                <div class="item">
+                    <div class="item-top">
+                        <div class="item-name">扬州大学 · 会计学 本科</div>
+                        <div class="item-time">2024.09 - 至今</div>
+                    </div>
+                    <div class="item-desc">
+                        GPA：4.37/5.0，年级排名第三，荣获校特等奖学金、茅台奖学金<br>
+                        主修高分课程：基础会计(99)、金融学(94)、中级财务会计(94)、财务管理(90)、经济法(91)、概率论(99)、政治经济学(93)
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 在校经历 -->
+        <div class="section">
+            <h2 class="section-title">在校经历</h2>
+            <div class="content">
+                <div class="item">
+                    <div class="item-top">
+                        <div class="item-name">就业创业协会 · 部长（核心干部）</div>
+                        <div class="item-time">2025.09 - 至今</div>
+                    </div>
+                    <div class="item-desc">
+                        统筹校园招聘会整体组织与推进工作，对接校内老师与校外企业，负责活动方案制定、流程排布及现场执行，保障各项活动有序开展，锻炼统筹规划、沟通协调能力。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 实习经历 -->
+        <div class="section">
+            <h2 class="section-title">实习经历</h2>
+            <div class="content">
+                <div class="item">
+                    <div class="item-top">
+                        <div class="item-name">泰州市高港区农业农村和水利局 · 会计实习生</div>
+                        <div class="item-time">2025.07 - 2025.08</div>
+                    </div>
+                    <div class="item-desc">
+                        协助开展村集体“三资”管理专项工作，梳理工作答复、审核备案台账；运用会计专业知识完成数据核对、资产核查，参与基层财务监督走访，强化财务数据审核与实务操作能力。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 项目经历 -->
+        <div class="section">
+            <h2 class="section-title">项目经历</h2>
+            <div class="content">
+                <div class="item">
+                    <div class="item-top">
+                        <div class="item-name">省级大学生创新训练计划项目 · 第三负责人</div>
+                        <div class="item-time">2026.04 - 至今</div>
+                    </div>
+                    <div class="item-desc">
+                        研究BNPL（先买后付）模式下消费者冲动消费与信贷风险作用机理，分析延期支付带来的资金感知弱化问题，重点研判青年、低收入群体信贷风险。梳理风险感知、数字素养等变量作用路径，总结风险生成机制，并制定对应风控方案，完成全套研究成果。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 社会实践 -->
+        <div class="section">
+            <h2 class="section-title">社会实践</h2>
+            <div class="content">
+                <div class="item">
+                    <div class="item-top">
+                        <div class="item-name">扬州大学“母校行”招生宣讲实践 · 团队骨干</div>
+                        <div class="item-time">2026.01 - 2026.02</div>
+                    </div>
+                    <div class="item-desc">
+                        负责活动前期筹备、人员分工与校方对接，分配宣讲、摄影、物资管理等岗位；主导线下宣讲与现场互动，开展升学指导；独立完成问卷设计、数据整理与分析，总结需求并提出优化方案，撰写完整实践报告。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 专业技能 -->
+        <div class="section">
+            <h2 class="section-title">专业技能</h2>
+            <div class="content">
+                <p>财务会计：熟练掌握会计准则，可独立完成账务处理、凭证录入、账目核对、票据审核等工作，账务记录准确率99%以上；具备成本核算、费用管控、纳税申报、报表编制等基础业务能力。</p>
+                <p style="margin-top:8px;">办公软件：精通Word、Excel（函数、数据透视表）、PPT，可高效完成财务文书撰写、数据统计分析、汇报材料制作。</p>
+            </div>
+        </div>
+
+        <!-- 荣誉证书 -->
+        <div class="section">
+            <h2 class="section-title">荣誉证书</h2>
+            <div class="content">
+                <div class="tag-group">
+                    <span class="tag">初级会计证</span>
+                    <span class="tag">银行从业资格证</span>
+                    <span class="tag">英语四级</span>
+                    <span class="tag">英语六级</span>
+                    <span class="tag">普通话二级甲等</span>
+                    <span class="tag">校特等奖学金</span>
+                    <span class="tag">茅台奖学金</span>
+                    <span class="tag">校三好学生</span>
+                    <span class="tag">优秀共青团员</span>
+                    <span class="tag">全国英语竞赛二等奖</span>
+                    <span class="tag">全国数学竞赛三等奖</span>
+                    <span class="tag">江苏省高数竞赛三等奖</span>
+                    <span class="tag">正大杯市场调研二等奖</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 联系方式 -->
+        <div class="contact">
+            <h2 class="section-title" style="text-align:center; border:none; padding:0;">联系我</h2>
+            <p>电话：13338870402</p>
+            <p>邮箱：814945391@qq.com</p>
+        </div>
+    </div>
+</body>
+</html>
